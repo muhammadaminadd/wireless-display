@@ -68,27 +68,20 @@ flowchart LR
 
 ## Quick Start
 
-### 1. Clone & Build on macOS
+### 1. Clone & Start on macOS (Zero-Config)
 
 ```bash
 git clone https://github.com/MuhammadAminAD/wireless-display.git
 cd wireless-display
-./build.sh
+./start.sh
 ```
 
-This builds all binaries into `dist/`:
-- `dist/mac-capture` — Swift virtual display + hardware H.264 encoder
-- `dist/mac-sender` — Go WebRTC UDP hub + embedded web player
-- `dist/hp-monitor.exe` — Optional standalone Windows executable
+`./start.sh` automatically compiles on the first run and starts the server with the optimal defaults (**1920×1080 @ 60 FPS, 30 Mbps H.264 High Profile, 0-latency WebRTC UDP, Extended Virtual Monitor**) — no extra CLI flags needed!
 
-### 2. Start the Wireless Display Server on Mac
-
-```bash
-./dist/mac-sender
-```
+*(To build manually without starting, run `./build.sh`, then launch `./dist/mac-sender` directly.)*
 
 > **First-time Permission:** macOS will ask for **Screen Recording** permission. Go to:
-> **System Settings → Privacy & Security → Screen Recording** and enable your Terminal app, then restart `./dist/mac-sender`.
+> **System Settings → Privacy & Security → Screen Recording** and enable your Terminal app, then restart `./start.sh`.
 
 Once started, you will see your local URL in the terminal:
 ```text

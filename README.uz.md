@@ -30,21 +30,19 @@
 
 ## O'rnatish va ishlatish
 
-### 1. Loyihani yuklab olish va yig'ish (MacBook'da)
+### 1. Yuklab olish va 1 ta buyruq bilan ishga tushirish (MacBook'da)
 
 ```bash
 git clone https://github.com/MuhammadAminAD/wireless-display.git
 cd wireless-display
-./build.sh
+./start.sh
 ```
 
-### 2. MacBook'da serverni ishga tushirish
+`./start.sh` birinchi marta o'zi avtomatik build qiladi va **hech qanday qo'shimcha parametrsiz** eng optimal sozlamalar bilan (**1920×1080 @ 60 FPS, 30 Mbps H.264 High Profile, 0-latency WebRTC UDP, virtual ikkinchi ekran**) ishga tushiradi.
 
-```bash
-./dist/mac-sender
-```
+*(Alohida build qilish uchun `./build.sh`, to'g'ridan-to'g'ri ishga tushirish uchun `./dist/mac-sender` buyrug'idan foydalanishingiz mumkin.)*
 
-> **Birinchi marta ishga tushirganda:** macOS *Screen Recording* ruxsatini so'rasa — **System Settings → Privacy & Security → Screen Recording** bo'limidan Terminal'ga ruxsat bering va `./dist/mac-sender` ni qayta ishga tushiring.
+> **Birinchi marta ishga tushirganda:** macOS *Screen Recording* ruxsatini so'rasa — **System Settings → Privacy & Security → Screen Recording** bo'limidan Terminal'ga ruxsat bering va `./start.sh` ni qayta ishga tushiring.
 
 ### 3. Windows (yoki boshqa qurilma) da ochish
 
