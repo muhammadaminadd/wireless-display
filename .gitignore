@@ -1,0 +1,30 @@
+# Compiled binaries
+dist/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Swift / Xcode
+.build/
+.swiftpm/
+*.xcodeproj/
+*.xcworkspace/
+
+# IDEs & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
