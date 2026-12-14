@@ -68,6 +68,21 @@ flowchart LR
 
 ## Quick Start
 
+### Option A: Download Prebuilt (no Xcode or Go needed)
+
+Universal binary for **Apple Silicon and Intel Macs** (macOS 13+):
+
+```bash
+curl -L -o wireless-display.zip https://github.com/muhammadaminadd/wireless-display/releases/latest/download/wireless-display-macos-universal.zip
+unzip wireless-display.zip && cd wireless-display
+xattr -dr com.apple.quarantine .   # allow the unsigned binaries to run
+./mac-sender
+```
+
+Then continue from step 3 below. Windows native client: [`hp-monitor.exe`](https://github.com/muhammadaminadd/wireless-display/releases/latest/download/hp-monitor.exe) (optional, the browser player works without it).
+
+### Option B: Build from Source
+
 ### 1. Clone & Start on macOS (Zero-Config)
 
 ```bash

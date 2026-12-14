@@ -30,6 +30,21 @@
 
 ## O'rnatish va ishlatish
 
+### Tayyor faylni yuklab olish (Xcode va Go kerak emas)
+
+**Apple Silicon va Intel Mac** uchun universal binary (macOS 13+):
+
+```bash
+curl -L -o wireless-display.zip https://github.com/muhammadaminadd/wireless-display/releases/latest/download/wireless-display-macos-universal.zip
+unzip wireless-display.zip && cd wireless-display
+xattr -dr com.apple.quarantine .   # imzosiz binary'larni ishga tushirishga ruxsat
+./mac-sender
+```
+
+Keyin quyidagi 3-qadamdan davom eting. Windows uchun native klient: [`hp-monitor.exe`](https://github.com/muhammadaminadd/wireless-display/releases/latest/download/hp-monitor.exe) (ixtiyoriy, brauzer o'zi yetarli).
+
+### Manba koddan yig'ish
+
 ### 1. Yuklab olish va 1 ta buyruq bilan ishga tushirish (MacBook'da)
 
 ```bash
