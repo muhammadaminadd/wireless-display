@@ -30,6 +30,13 @@
 
 ## O'rnatish va ishlatish
 
+### Homebrew orqali (tavsiya)
+
+```bash
+brew install muhammadaminadd/tap/wireless-display
+wireless-display
+```
+
 ### Tayyor faylni yuklab olish (Xcode va Go kerak emas)
 
 **Apple Silicon va Intel Mac** uchun universal binary (macOS 13+):
